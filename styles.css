@@ -1,0 +1,29 @@
+body{
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+   
+}
+
+.card{
+    display: block;
+    margin: 0 auto;
+    width: 400px;
+     border:  1px;
+     border-color: blue;
+     border-bottom: 8px solid #030248 ;
+     padding: 20px;
+     display: flex;
+     justify-content: space-around;
+     color: #2b2839;
+     background-color: #ddebf8;
+     text-align: center;
+}
+
+.dotted{
+    b;
+    
+}
+
+    .minato{
+    width: 150px;
+}
